@@ -1,0 +1,8 @@
+/label-fallback
+/label-fallback.exe
+*.test
+coverage.out
+.env*
+.DS_Store
+.idea/
+.vscode/
